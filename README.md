@@ -47,12 +47,6 @@
   </a>
 </p>
 
-<p>
-  <a href="https://leetcode.com/u/himanshur0510/">
-    <img src="https://img.shields.io/badge/LeetCode-himanshur0510-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
-
 ---
 
 ⭐️ Thanks for visiting my profile!

@@ -31,17 +31,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=himanshur0510&theme=tokyonight" width="48%" />
   <img src="https://streak-stats.demolab.com?user=himanshur0510&theme=tokyonight&hide_border=true" width="48%" />
 </p>
-
----
-
-## 🧩 LeetCode Statistics
-
-<p align="center">
-  <a href="https://leetcode.com/u/himanshur0510/">
-    <img src="https://leetcard.jacoblin.cool/himanshur0510?theme=dark" />
-  </a>
-</p>
-
 ---
 
 ## 📫 Contact Me

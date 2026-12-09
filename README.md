@@ -28,7 +28,6 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=himanshur0510&theme=tokyonight" width="48%" height="48%" />
   <img src="https://streak-stats.demolab.com?user=himanshur0510&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 ---
